@@ -43,7 +43,7 @@ This project demonstrates an end-to-end workflow using **Gemini**, **FAISS**, an
 
 ### 1. Clone the repository
 
-`git clone https://github.com/your-username/amity-handbook-rag.git cd amity-handbook-rag`
+`git clone https://github.com/goblinasaddy/RAG-College-Student_Handbook.git`
 
 ### 2. Create a virtual environment
 
